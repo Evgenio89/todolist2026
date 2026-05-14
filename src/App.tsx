@@ -101,8 +101,6 @@ export const App = () => {
         filteredTask = todolistTasks.filter(task => task.isDone)
       }
 
-      
-
         return(
           <TodolistItem  
                         key={todolist.id}
